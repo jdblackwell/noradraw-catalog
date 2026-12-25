@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NoraDraw Catalog</title>
+  <style>
+    :root { --paper:#fffaf2; --plum:#41314e; --grape:#674989; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--plum); font-family: ui-rounded, "Nunito", "Segoe UI", system-ui, sans-serif; }
+    header { padding: 28px 20px 8px; max-width: 1100px; margin: 0 auto; }
+    h1 { margin: 0; font-size: 2.2rem; letter-spacing: -0.02em; }
+    .sub { color: var(--grape); margin: 6px 0 0; }
+    .feed { margin-top: 10px; font-size: 0.95rem; }
+    .feed code { background: #fff; border: 1px solid #e6dccb; border-radius: 8px; padding: 2px 8px; }
+    main { max-width: 1100px; margin: 0 auto; padding: 8px 20px 48px; }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; margin: 16px 0 18px; }
+    button.chip { border: 1.5px solid #d9cbb8; background: #fff; color: var(--plum); border-radius: 999px; padding: 8px 14px; font: inherit; cursor: pointer; }
+    button.chip[aria-pressed="true"] { background: var(--grape); border-color: var(--grape); color: #fff; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
+    .card { background:#fff; border: 1.5px solid #eadfce; border-radius: 18px; padding: 10px; cursor: pointer; text-align: left; color: inherit; font: inherit; }
+    .card img { width:100%; aspect-ratio: 1; object-fit: contain; background:#fff; border-radius: 12px; display:block; }
+    .card h2 { font-size: 1rem; margin: 8px 4px 2px; }
+    .card p { margin: 0 4px 4px; color: var(--grape); font-size: 0.85rem; }
+    dialog { border: none; border-radius: 20px; padding: 16px; background: var(--paper); color: var(--plum); max-width: min(92vw, 720px); }
+    dialog::backdrop { background: rgba(65,49,78,.45); }
+    dialog img { width: 100%; background: #fff; border-radius: 12px; }
+    dialog h2 { margin: 10px 0 4px; }
+    .meta { color: var(--grape); margin: 0 0 10px; }
+    .close { float: right; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NoraDraw Catalog</h1>
+    <p class="sub">Free CC0 coloring pages for NoraDraw.</p>
+    <p class="feed">Feed: <code id="feed"></code></p>
+  </header>
+  <main>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </main>
+  <dialog id="preview">
+    <button class="chip close" id="close" type="button">Close</button>
+    <img id="full" alt="">
+    <h2 id="ptitle"></h2>
+    <p class="meta" id="pmeta"></p>
+  </dialog>
+  <script>
+    const feedUrl = new URL("./catalog.json", location.href).href;
+    document.getElementById("feed").textContent = feedUrl;
+    const levels = ["Quick Color", "Explore", "Zoom In"];
+    let catalog = null;
+    let theme = "all";
+
+    function renderFilters() {
+      const box = document.getElementById("filters");
+      box.innerHTML = "";
+      const items = [{ id: "all", title: "All pages" }, ...catalog.themes];
+      for (const item of items) {
+        const b = document.createElement("button");
+        b.className = "chip";
+        b.type = "button";
+        b.textContent = item.title;
+        b.setAttribute("aria-pressed", theme === item.id ? "true" : "false");
+        b.onclick = () => { theme = item.id; renderFilters(); renderGrid(); };
+        box.appendChild(b);
+      }
+    }
+
+    function themeTitle(id) {
+      return (catalog.themes.find(t => t.id === id) || { title: id }).title;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("grid");
+      grid.innerHTML = "";
+      for (const page of catalog.pages.filter(p => theme === "all" || p.theme === theme)) {
+        const card = document.createElement("button");
+        card.className = "card";
+        card.type = "button";
+        card.innerHTML = '<img alt=""><h2></h2><p></p>';
+        card.querySelector("img").src = page.thumb;
+        card.querySelector("img").alt = page.title;
+        card.querySelector("h2").textContent = page.title;
+        card.querySelector("p").textContent = themeTitle(page.theme) + " · " + (levels[page.level] || "Family page");
+        card.onclick = () => openPreview(page);
+        grid.appendChild(card);
+      }
+    }
+
+    function openPreview(page) {
+      const dlg = document.getElementById("preview");
+      document.getElementById("full").src = page.image;
+      document.getElementById("full").alt = page.title;
+      document.getElementById("ptitle").textContent = page.title;
+      document.getElementById("pmeta").textContent = themeTitle(page.theme) + " · " + (levels[page.level] || "") + " · " + page.license;
+      dlg.showModal();
+    }
+
+    document.getElementById("close").onclick = () => document.getElementById("preview").close();
+
+    fetch("./catalog.json").then(r => r.json()).then(data => {
+      catalog = data;
+      renderFilters();
+      renderGrid();
+    }).catch(() => {
+      document.getElementById("grid").textContent = "Could not load catalog.json.";
+    });
+  </script>
+</body>
+</html>

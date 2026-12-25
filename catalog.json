@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25",
+  "themes": [
+    {
+      "id": "space",
+      "title": "Space"
+    },
+    {
+      "id": "animals",
+      "title": "Animals"
+    },
+    {
+      "id": "ocean",
+      "title": "Ocean"
+    },
+    {
+      "id": "fantasy",
+      "title": "Fantasy"
+    }
+  ],
+  "pages": [
+    {
+      "id": "rocket-in-space",
+      "title": "Rocket in Space",
+      "theme": "space",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/rocket-in-space.png",
+      "thumb": "thumbs/rocket-in-space.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "happy-brontosaurus",
+      "title": "Happy Brontosaurus",
+      "theme": "animals",
+      "level": 0,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/happy-brontosaurus.png",
+      "thumb": "thumbs/happy-brontosaurus.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "friendly-octopus",
+      "title": "Friendly Octopus",
+      "theme": "ocean",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/friendly-octopus.png",
+      "thumb": "thumbs/friendly-octopus.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "cozy-mushroom-house",
+      "title": "Cozy Mushroom House",
+      "theme": "fantasy",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/cozy-mushroom-house.png",
+      "thumb": "thumbs/cozy-mushroom-house.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "smiling-butterfly",
+      "title": "Smiling Butterfly",
+      "theme": "animals",
+      "level": 0,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/smiling-butterfly.png",
+      "thumb": "thumbs/smiling-butterfly.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "sailboat-on-waves",
+      "title": "Sailboat on Waves",
+      "theme": "ocean",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/sailboat-on-waves.png",
+      "thumb": "thumbs/sailboat-on-waves.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "baby-unicorn",
+      "title": "Baby Unicorn",
+      "theme": "fantasy",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/baby-unicorn.png",
+      "thumb": "thumbs/baby-unicorn.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "starry-castle",
+      "title": "Starry Castle",
+      "theme": "fantasy",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/starry-castle.png",
+      "thumb": "thumbs/starry-castle.png",
+      "width": 768,
+      "height": 768
+    }
+  ]
+}

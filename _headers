@@ -1,0 +1,11 @@
+/*
+  Access-Control-Allow-Origin: *
+
+/catalog.json
+  Cache-Control: public, max-age=300
+
+/pages/*
+  Cache-Control: public, max-age=86400
+
+/thumbs/*
+  Cache-Control: public, max-age=86400
