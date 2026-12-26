@@ -139,6 +139,54 @@
       "thumb": "thumbs/starry-unicorns.png",
       "width": 768,
       "height": 768
+    },
+    {
+      "id": "sky-leap",
+      "title": "Sky Leap",
+      "theme": "fantasy",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/sky-leap.png",
+      "thumb": "thumbs/sky-leap.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "crystal-pond",
+      "title": "Crystal Pond",
+      "theme": "fantasy",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/crystal-pond.png",
+      "thumb": "thumbs/crystal-pond.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "royal-winged-unicorn",
+      "title": "Royal Winged Unicorn",
+      "theme": "fantasy",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/royal-winged-unicorn.png",
+      "thumb": "thumbs/royal-winged-unicorn.png",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "starlight-friends",
+      "title": "Starlight Friends",
+      "theme": "fantasy",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/starlight-friends.png",
+      "thumb": "thumbs/starlight-friends.png",
+      "width": 768,
+      "height": 768
     }
   ]
 }
