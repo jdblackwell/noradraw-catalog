@@ -127,6 +127,18 @@
       "thumb": "thumbs/milo-the-cat.png",
       "width": 768,
       "height": 768
+    },
+    {
+      "id": "starry-unicorns",
+      "title": "Starry Unicorns",
+      "theme": "fantasy",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/starry-unicorns.png",
+      "thumb": "thumbs/starry-unicorns.png",
+      "width": 768,
+      "height": 768
     }
   ]
 }
