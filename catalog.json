@@ -149,8 +149,8 @@
       "attribution": "NoraDraw Catalog",
       "image": "pages/sky-leap.png",
       "thumb": "thumbs/sky-leap.png",
-      "width": 768,
-      "height": 768
+      "width": 1280,
+      "height": 1280
     },
     {
       "id": "crystal-pond",
@@ -161,8 +161,8 @@
       "attribution": "NoraDraw Catalog",
       "image": "pages/crystal-pond.png",
       "thumb": "thumbs/crystal-pond.png",
-      "width": 768,
-      "height": 768
+      "width": 1280,
+      "height": 1280
     },
     {
       "id": "royal-winged-unicorn",
@@ -173,8 +173,8 @@
       "attribution": "NoraDraw Catalog",
       "image": "pages/royal-winged-unicorn.png",
       "thumb": "thumbs/royal-winged-unicorn.png",
-      "width": 768,
-      "height": 768
+      "width": 1280,
+      "height": 1280
     },
     {
       "id": "starlight-friends",
@@ -185,8 +185,8 @@
       "attribution": "NoraDraw Catalog",
       "image": "pages/starlight-friends.png",
       "thumb": "thumbs/starlight-friends.png",
-      "width": 768,
-      "height": 768
+      "width": 1280,
+      "height": 1280
     }
   ]
 }
