@@ -17,6 +17,10 @@
     {
       "id": "fantasy",
       "title": "Fantasy"
+    },
+    {
+      "id": "dragons",
+      "title": "Dragons"
     }
   ],
   "pages": [
@@ -185,6 +189,66 @@
       "attribution": "NoraDraw Catalog",
       "image": "pages/starlight-friends.png",
       "thumb": "thumbs/starlight-friends.png",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "id": "friendly-dragon",
+      "title": "Friendly Dragon",
+      "theme": "dragons",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/friendly-dragon.png",
+      "thumb": "thumbs/friendly-dragon.png",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "id": "fiery-dragon",
+      "title": "Fiery Dragon",
+      "theme": "dragons",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/fiery-dragon.png",
+      "thumb": "thumbs/fiery-dragon.png",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "id": "treasure-hoard-dragon",
+      "title": "Treasure Hoard Dragon",
+      "theme": "dragons",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/treasure-hoard-dragon.png",
+      "thumb": "thumbs/treasure-hoard-dragon.png",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "id": "ice-crystal-dragon",
+      "title": "Ice Crystal Dragon",
+      "theme": "dragons",
+      "level": 1,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/ice-crystal-dragon.png",
+      "thumb": "thumbs/ice-crystal-dragon.png",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "id": "dragon-and-hatchling",
+      "title": "Dragon & Hatchling",
+      "theme": "dragons",
+      "level": 2,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/dragon-and-hatchling.png",
+      "thumb": "thumbs/dragon-and-hatchling.png",
       "width": 1280,
       "height": 1280
     }
