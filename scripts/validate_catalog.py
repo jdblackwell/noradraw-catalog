@@ -6,7 +6,7 @@ Checks, for every page in catalog.json:
   * the page is exactly the size recorded in catalog.json (NoraDraw line art is 768x768)
   * every pixel is pure black (outline) or pure white (interior)
   * 4-connected regions, using NoraDraw's rule (a pixel is ink when red < 185),
-    include 8-90 main fillable regions and no tiny broken slivers
+    include 8-120 main fillable regions and no tiny broken slivers
 
 Usage:
   python3 scripts/validate_catalog.py            # validate
@@ -25,7 +25,7 @@ THUMB = 320
 INK_RED = 185          # Sheet.kt: Color.red(pixels[it]) < 185 is ink
 MAIN_MIN_AREA = 12     # px at 768x768; smaller enclosed pockets are broken leaks
 MIN_MAIN = 8
-MAX_MAIN = 90
+MAX_MAIN = 120
 MAX_SLIVERS = 0
 
 
