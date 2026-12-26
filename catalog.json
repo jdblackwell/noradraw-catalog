@@ -115,6 +115,18 @@
       "thumb": "thumbs/starry-castle.png",
       "width": 768,
       "height": 768
+    },
+    {
+      "id": "milo-the-cat",
+      "title": "Milo the Cat",
+      "theme": "animals",
+      "level": 0,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/milo-the-cat.png",
+      "thumb": "thumbs/milo-the-cat.png",
+      "width": 768,
+      "height": 768
     }
   ]
 }
