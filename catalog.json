@@ -251,6 +251,18 @@
       "thumb": "thumbs/dragon-and-hatchling.png",
       "width": 1280,
       "height": 1280
+    },
+    {
+      "id": "couch-cat",
+      "title": "Couch Cat",
+      "theme": "animals",
+      "level": 0,
+      "license": "CC0-1.0",
+      "attribution": "NoraDraw Catalog",
+      "image": "pages/couch-cat.png",
+      "thumb": "thumbs/couch-cat.png",
+      "width": 1280,
+      "height": 1280
     }
   ]
 }
