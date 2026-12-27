@@ -253,14 +253,14 @@
       "height": 1280
     },
     {
-      "id": "couch-cat",
-      "title": "Couch Cat",
+      "id": "angus",
+      "title": "Angus",
       "theme": "animals",
       "level": 0,
       "license": "CC0-1.0",
       "attribution": "NoraDraw Catalog",
-      "image": "pages/couch-cat.png",
-      "thumb": "thumbs/couch-cat.png",
+      "image": "pages/angus.png",
+      "thumb": "thumbs/angus.png",
       "width": 1280,
       "height": 1280
     }
